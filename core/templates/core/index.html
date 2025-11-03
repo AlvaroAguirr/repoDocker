@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <title>Mini App Django</title>
+</head>
+<body>
+  <h1>Mini App Django - Items</h1>
+  <p>Agrega items desde el admin: /admin/</p>
+  <ul>
+    {% for item in items %}
+      <li>{{ item.name }} — {{ item.created }}</li>
+    {% empty %}
+      <li>No hay items aún.</li>
+    {% endfor %}
+  </ul>
+</body>
+</html>
